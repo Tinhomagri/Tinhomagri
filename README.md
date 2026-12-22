@@ -1,85 +1,20 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=051e7a&height=120&section=header" alt="header"/> 
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=6000&pause=1000&color=FFFFFF&background=255BFF00&vCenter=true&width=435&height=60&lines=Hello%2C+i+'am+Wellington+Magri+%F0%9F%8F%85;Full+stack+Developer" alt="Typing SVG" /></a>
-
-Apaixonado por desenvolvimento **Web e Mobile**, com foco em **soluções escaláveis, experiência do usuário** e boas práticas de código.  
-
----
-
-## 👨‍💻 Sobre mim
-- 🎓 Graduado em **Análise e Desenvolvimento de Sistemas**  
-- 🚀 Atuando como **Desenvolvedor Júnior FullStack - T4EGROUP**  
-
----
-
-## 🔗 Conecte-se comigo
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tinhomagri-dev/)  
-
-✉️ wellington.filipe@t4egroup.com.br 
-
----
-
-## 🚀 Projetos em Destaque
-- [**Chatbot**](https://github.com/Tinhomagri/chatbot) → Plataforma de gestão de mensagens automáticas (**Python + twilio**)    
-- [**Taskly**](https://github.com/Tinhomagri/Taskly) → Gerenciador de tarefas inteligente (**Python**)
-
-## Atualmente:
- - **Atuando como Desenvolvedor Full Stack**
- - *Solucionando problemas de empresas.*
- - *Entregando Qualidade e Eficiência.*
- - *Aprendizado contínuo.*
-
----
-
-## 📊 Estatísticas
-![Contribuições 3D](./profile-3d-contrib/profile-night-rainbow.svg)  
-![GitHub Details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tinhomagri&theme=dracula)
-
-
- 
-
----
-
-## 🛠️ Tecnologias
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,html,css,scss,bootstrap,tailwind,javascript,typescript,python,django,react,postgres,angular,vue,nodejs,php,laravel,mysql,docker,mongodb,flutter,dart,vite,figma,windows"  />
-</div>
-
----
-
-<div align="center">
-
-  <table align="center">
-  <tr>
-    <td valign="top">
-      <p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=joaom543agri&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=joaom543agri&cover_image=true&theme=default&show_offline=true&background_color=000000&interchange=true&profanity=true&hide_remaster=false&bar_color=0011ff">
-  </a>
+<p align="center">
+<img src="./assets/intro.svg" alt="Wellington Magri, Full Stack Developer by T4E Group" width="100%" align="top">
+<img src="./assets/sobre.svg" alt="Sou desenvolvedor full stack na T4E Group e formado em Análise e Desenvolvimento de Sistemas pela Universidade de Sorocaba. Trabalho com React e TypeScript na interface e com Python e Django no backend. Nos projetos pessoais, exploro IA que roda localmente, sem enviar dados para fora da máquina." width="100%" align="top">
+<a href="https://www.linkedin.com/in/tinhomagri-dev/"><img src="./assets/botao-linkedin.svg" alt="LinkedIn" width="33.33%" align="top"></a><a href="mailto:wellington.filipe@t4egroup.com.br"><img src="./assets/botao-email.svg" alt="E-mail" width="33.33%" align="top"></a><a href="https://www.t4egroup.com.br"><img src="./assets/botao-t4e.svg" alt="T4E Group" width="33.33%" align="top"></a>
+<img src="./assets/titulo-ano.svg" alt="Meu ano em código" width="100%" align="top">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/contribuicoes-parado.svg"><img src="./assets/contribuicoes.svg" alt="2.751 contribuições nos últimos 12 meses, 264 dias ativos, recorde de 65 em 09/12. O robô Bit pula em cada dia, de 01/01 até hoje, e zera as contribuições." width="100%" align="top"></picture>
+<img src="./assets/titulo-destaque.svg" alt="Projetos em destaque" width="100%" align="top">
+<a href="https://github.com/Tinhomagri/notinha"><img src="./assets/projeto-notinha.svg" alt="Notinha: A foto da nota do fornecedor vira uma planilha de custo de insumos, sem sair do computador do restaurante. O programa confere a conta de cada linha: o que a IA lê errado é relido e, se ainda não fechar, sai marcado para revisão. Python, Gemma 3, Ollama." width="100%" align="top"></a>
+<a href="https://github.com/Tinhomagri/pr-master"><img src="./assets/projeto-pr-master.svg" alt="PR Master: Analisa pull requests e entrega o relatório no terminal, sem escrever nada no GitHub. Verifica o padrão do projeto, riscos clássicos de produção e conflitos com as branches principais. Python, Git, Claude." width="100%" align="top"></a>
+<a href="https://github.com/Tinhomagri/t4e-office"><img src="./assets/projeto-t4e-office.svg" alt="T4E Office: Gestão de projetos com Kanban, sprints, métricas e copiloto de IA, criada para o T4E Dev Challenge 2026. O diferencial é um escritório isométrico em tempo real, que mostra quem está online e em qual card cada pessoa trabalha. React, TypeScript, Django, DDD, PostgreSQL, Docker." width="100%" align="top"></a>
+<img src="./assets/titulo-mais.svg" alt="Mais projetos" width="100%" align="top">
+<a href="https://github.com/Tinhomagri/trilha-offline"><img src="./assets/mais-trilha.svg" alt="trilha: Identifica pássaros pelo canto, sem internet. Python, BirdNET, Gemma." width="50%" align="top"></a><a href="https://github.com/Tinhomagri/lean-claude"><img src="./assets/mais-lean-claude.svg" alt="lean-claude: Skill para o Claude Code gastar menos tokens, publicada no npm. JavaScript." width="50%" align="top"></a>
+<a href="https://github.com/Tinhomagri/sloth-alias"><img src="./assets/mais-sloth-alias.svg" alt="sloth-alias: Sugere atalhos para os comandos que você mais repete. Python, Ollama." width="50%" align="top"></a><a href="https://github.com/Tinhomagri/haunted-terminal"><img src="./assets/mais-haunted-terminal.svg" alt="Haunted Terminal: Um fantasma que comenta seus comandos no terminal. Python, Shell, Gemma." width="50%" align="top"></a>
+<img src="./assets/titulo-tecnologias.svg" alt="Tecnologias" width="100%" align="top">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/tecnologias-parado.svg"><img src="./assets/tecnologias.svg" alt="Tecnologias. Frontend: TypeScript, JavaScript, React, Vue, Angular, Tailwind, Vite, HTML5, CSS3, Bootstrap. Backend: Python, Django, Node.js, PHP, Laravel. Mobile: Flutter, Dart. Arquitetura: DDD, APIs REST, Odoo. Dados e infra: PostgreSQL, MySQL, MongoDB, Docker, Git, GitHub. IA e automação: Anthropic API, Agentes, WhatsApp Business." width="100%" align="top"></picture>
+<img src="./assets/titulo-trajetoria.svg" alt="Trajetória" width="100%" align="top">
+<img src="./assets/trajetoria.svg" alt="Trajetória. 2023: Projetos acadêmicos, Universidade de Sorocaba. Sistema em Python com MySQL e site do IntegraPet, app de cuidados com pets. ago. 2025: Estágio Full Stack, T4E Group. Entrada na equipe de desenvolvimento. out. 2025: Full Stack Júnior, T4E Group. Desenvolvimento de sistemas, da interface ao banco de dados." width="100%" align="top">
+<img src="./assets/titulo-certificacoes.svg" alt="Certificações" width="100%" align="top">
+<a href="https://www.linkedin.com/in/tinhomagri-dev/"><img src="./assets/certificacoes.svg" alt="Certificações. Tecnólogo em Análise e Desenvolvimento de Sistemas, UNISO, dez. 2025; Neo4j Certified Professional, Neo4j, mai. 2025; Hacktoberfest 2026, Hacktoberfest, out. 2026; Python, Santander Brasil, jun. 2025; Primeiros Passos com Python, DIO; Crie um Portfólio Vencedor, DIO." width="100%" align="top"></a>
 </p>
-        <p align="center">
-          <img src="https://img.shields.io/badge/dynamic/json?url=https://worldtimeapi.org/api/ip&query=datetime&label=Last%20Updated&color=informational&style=flat-square&logo=clockify" alt="Last Updated"/>
-        </p>
-    </td>
-    <td valign="top">
-     <p align="center">
-       <img src="https://i.pinimg.com/originals/7b/7a/49/7b7a49c20326e3cbfdccb534ca0366f1.gif"/>
-        </p>
-     <p aling="center">Ouçando Musga</p>
-    </td>
-</table>
-
-</div>
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-</picture>
-
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=051e7a&height=120&section=footer" alt="footer"/>
-
-

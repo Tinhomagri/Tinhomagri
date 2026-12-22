@@ -1,0 +1,27 @@
+name: Atualizar contribuições
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # todo dia às 3h de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/contribuicoes.mjs "$GITHUB_REPOSITORY_OWNER" assets && node scripts/revela.mjs .
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Salvar se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || { git commit -m "Atualiza contribuições" && git push; }
